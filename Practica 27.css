@@ -1,0 +1,36 @@
+
+body {
+    background: linear-gradient(to right, #74ebd5, #ACB6E5); /* degradado bonito */
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+
+button {
+    background-color: #ff6b6b;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+
+button:hover {
+    background-color: #ff4757;
+    transform: scale(1.05);
+}
+
+
+button:active {
+    transform: scale(0.95);
+}
